@@ -1,4 +1,9 @@
-OS / Environment
+# Info
+For each of the experiments in the results folder, there is an info.txt file. This file contains information whether the experiment was executed with or without the --dse-only-once flag which is used to execute the first version of the ACFR algorithm. Furthermore, the file also contains a commit hash which corresponds to the commit at which the experiments were executed.
+
+# Environment
+
+## OS / Environment
 Distributor ID: Ubuntu
 Description: Ubuntu 18.04.3 LTS
 Release: 18.04
@@ -6,7 +11,7 @@ Codename: bionic
 Python version: 3.6.8
 Manticore version: 0.3.0
 
-Python Packages:
+## Python Packages:
 ailment==8.19.7.25
 alabaster==0.7.12
 ana==0.6
