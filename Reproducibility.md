@@ -12,6 +12,7 @@ Release: 18.04
 Codename: bionic  
 Python version: 3.6.8  
 Manticore version: 0.3.0  
+Java version: 11.0.4
 
 ## Python Packages:
 ailment==8.19.7.25  
